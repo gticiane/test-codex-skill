@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel Financial Analyst"
+  short_description: "Analyze project Excel files like a financial analyst"
+  default_prompt: "Use $excel-financial-analyst to inspect the Excel files in this project and produce a financial analysis."
